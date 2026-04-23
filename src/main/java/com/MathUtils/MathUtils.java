@@ -19,4 +19,9 @@ public class MathUtils {
         logger.info("Kết quả là: {}", result);
         return result;
     }
+    public void createTempFile() throws java.io.IOException {
+        // LỖI: Dùng dấu gạch chéo ngược (\) - Chỉ chạy được trên Windows
+        java.io.File file = new java.io.File("target\\temp_data.txt");
+        file.createNewFile();
+    }
 }
